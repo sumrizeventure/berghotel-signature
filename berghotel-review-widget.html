@@ -15,11 +15,18 @@
   or make that repository private, or the images disappear from every email
   already sent. To change an image, replace the file there under the same name.
 
-  Note: every row of the card is its own full-width link with the padding inside it,
-  so the whole card, edges included, opens the review page. Gmail's editor would
-  break a single link wrapped around a table. The 100% width is set with the
-  width="100%" attribute on purpose: Chrome turns CSS percentages into fixed
-  pixels when copying, which would break the mobile layout.
+  LINKS: set for Berghotel Eisenach. If you reuse this file for another business, replace BOTH
+  before use:
+  - Review link (5x): https://search.google.com/local/writereview?placeid=ChIJIyXVLJucpEcRmh2x8VJpN3U
+  - Feedback e-mail (1x): info@berghotel-eisenach.de
+
+  STRUCTURE: two separate click areas, never nested. Review area: every row above the
+  grey line is its own full-width link to the review page, so the whole area is
+  clickable (Gmail's editor would break a single link wrapped around several rows).
+  Feedback line: its own row below, outside the review links, kept grey and low-key;
+  only the word "hier" is a mailto link. Width: width="340" attribute (classic Outlook
+  respects it) plus max-width:100% so it shrinks on small phones. No CSS percentages:
+  Chrome's copy turns them into fixed pixels.
 -->
 <!DOCTYPE html>
 <html lang="de">
@@ -29,7 +36,7 @@
 <title>Berghotel Eisenach Bewertung</title>
 </head>
 <body style="margin:0;padding:24px 16px;">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#FFFFFF" style="max-width:340px;border-collapse:separate;border-spacing:0;background-color:#FFFFFF;border:1px solid #DCD6C8;border-radius:12px;color:#3A3A3A;font-family:Arial,Helvetica,sans-serif;">
+<table role="presentation" width="340" cellpadding="0" cellspacing="0" border="0" bgcolor="#FFFFFF" style="max-width:100%;border-collapse:separate;border-spacing:0;background-color:#FFFFFF;border:1px solid #DCD6C8;border-radius:12px;color:#3A3A3A;font-family:Arial,Helvetica,sans-serif;">
 <tr>
 <td align="center" style="padding:0;text-align:center;">
 <a href="https://search.google.com/local/writereview?placeid=ChIJIyXVLJucpEcRmh2x8VJpN3U" target="_blank" title="Jetzt auf Google bewerten" style="display:block;padding:12px 20px 0 20px;text-align:center;text-decoration:none;color:#585858;"><img src="https://sumrizeventure.github.io/berghotel-signature/berghotel-logo.png" width="160" height="136" alt="Berghotel Eisenach" style="display:inline-block;width:160px;height:136px;border:0;outline:none;text-decoration:none;vertical-align:top;color:#585858;font-family:Georgia,'Times New Roman',Times,serif;font-size:16px;font-weight:bold;"></a>
@@ -42,7 +49,7 @@
 </tr>
 <tr>
 <td align="center" style="padding:0;text-align:center;">
-<a href="https://search.google.com/local/writereview?placeid=ChIJIyXVLJucpEcRmh2x8VJpN3U" target="_blank" title="Jetzt auf Google bewerten" style="display:block;padding:12px 20px 0 20px;text-align:center;text-decoration:none;color:#3A3A3A;"><span style="color:#3A3A3A;font-family:Georgia,'Times New Roman',Times,serif;font-size:16px;font-weight:bold;line-height:21px;">Wie hat Ihnen Ihr Aufenthalt gefallen?</span></a>
+<a href="https://search.google.com/local/writereview?placeid=ChIJIyXVLJucpEcRmh2x8VJpN3U" target="_blank" title="Jetzt auf Google bewerten" style="display:block;padding:12px 20px 0 20px;text-align:center;text-decoration:none;color:#3A3A3A;"><span style="color:#3A3A3A;font-family:Georgia,'Times New Roman',Times,serif;font-size:16px;font-weight:bold;line-height:21px;">Wie hat Ihnen Ihr Aufenthalt&nbsp;gefallen?</span></a>
 </td>
 </tr>
 <tr>
@@ -52,8 +59,11 @@
 </tr>
 <tr>
 <td align="center" style="padding:0;text-align:center;">
-<a href="https://search.google.com/local/writereview?placeid=ChIJIyXVLJucpEcRmh2x8VJpN3U" target="_blank" title="Jetzt auf Google bewerten" style="display:block;padding:16px 20px 20px 20px;text-align:center;text-decoration:none;color:#FFFFFF;"><span style="display:inline-block;padding:10px 22px;border-radius:20px;background-color:#585858;color:#FFFFFF;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;line-height:18px;text-decoration:none;">Jetzt auf Google bewerten</span></a>
+<a href="https://search.google.com/local/writereview?placeid=ChIJIyXVLJucpEcRmh2x8VJpN3U" target="_blank" title="Jetzt auf Google bewerten" style="display:block;padding:16px 20px 14px 20px;text-align:center;text-decoration:none;color:#FFFFFF;"><span style="display:inline-block;padding:10px 22px;border-radius:20px;background-color:#585858;color:#FFFFFF;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;line-height:18px;text-decoration:none;">Jetzt auf Google bewerten</span></a>
 </td>
+</tr>
+<tr>
+<td align="center" style="padding:0 20px 14px 20px;text-align:center;color:#8A8478;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:17px;"><span style="color:#8A8478;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:17px;">Etwas hat nicht gepasst? <span style="white-space:nowrap;">Schreiben Sie uns <a href="mailto:info@berghotel-eisenach.de?subject=Feedback%20zu%20meinem%20Aufenthalt" title="E-Mail an das Berghotel Eisenach schreiben" style="color:#8A8478;text-decoration:underline;">hier</a>.</span></span></td>
 </tr>
 </table>
 </body>
