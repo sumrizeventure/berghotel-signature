@@ -2,7 +2,7 @@
 
 Hosts the images for the Google review card used in the email signature of the
 Berghotel Eisenach. The card links to the hotel's Google review page. Below it, a
-quiet grey line ("Etwas hat nicht gepasst? Schreiben Sie mir hier.") opens an email
+quiet grey line ("Etwas hat nicht gepasst? Schreiben Sie uns hier.") opens an email
 to info@berghotel-eisenach.de; only the word "hier" is a link.
 
 | File | Purpose |
