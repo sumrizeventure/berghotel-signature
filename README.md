@@ -33,3 +33,11 @@ content of `ghl-code.txt` where the card should appear.
 | `ghl-code.txt` | Paste-ready code for GHL: card image (links to the review page) + feedback line image (opens the email). |
 | `berghotel-card-image.png` | The card as one image (340 px wide, stored at 3×). |
 | `berghotel-feedback-image.png` | The grey feedback line as an image. |
+
+## Premium variant
+
+`berghotel-premium-review-widget.html` is the same card in the premium style: the logo sits on a
+black "card face" image (`berghotel-card-face.png`, graphite with a soft shadow, no chip, so it
+does not look like a payment card), the card has 18px corners and no divider. Install it like
+the normal card. `ghl-code-premium.txt` is its image version for GoHighLevel
+(`berghotel-premium-card-image.png`, `berghotel-premium-feedback-image.png`).
