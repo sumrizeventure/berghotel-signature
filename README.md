@@ -51,4 +51,4 @@ sent. `ghl-code-premium.txt` still shows the earlier premium design.
 
 ### White version
 
-`berghotel-premium-white-review-widget.html`: white Twin card (face `berghotel-card-face-white-v1.png`, logo in warm dark ink; button `berghotel-cta-white-v1.png`). All Berghotel premium cards now use Arial for the headline, like the other cards.
+`berghotel-premium-white-review-widget.html`: white Twin card (face `berghotel-card-face-white-v1.png`, logo in warm dark ink; black Twin button `berghotel-cta-v1.png`; the earlier white button `berghotel-cta-white-v1.png` stays online). All Berghotel premium cards now use Arial for the headline, like the other cards.
